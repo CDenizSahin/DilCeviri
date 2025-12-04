@@ -1,0 +1,17 @@
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\bin\Debug\net8.0-windows\TranslationApp.exe
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\bin\Debug\net8.0-windows\TranslationApp.deps.json
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\bin\Debug\net8.0-windows\TranslationApp.runtimeconfig.json
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\bin\Debug\net8.0-windows\TranslationApp.dll
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\bin\Debug\net8.0-windows\TranslationApp.pdb
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\bin\Debug\net8.0-windows\RestSharp.dll
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\TranslationApp.csproj.AssemblyReference.cache
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\TranslationApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\TranslationApp.AssemblyInfoInputs.cache
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\TranslationApp.AssemblyInfo.cs
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\TranslationApp.csproj.CoreCompileInputs.cache
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\Translat.39BDBB59.Up2Date
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\TranslationApp.dll
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\refint\TranslationApp.dll
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\TranslationApp.pdb
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\TranslationApp.genruntimeconfig.cache
+C:\Users\cemde\OneDrive\Desktop\ceviri\TranslationApp\obj\Debug\net8.0-windows\ref\TranslationApp.dll
